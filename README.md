@@ -20,6 +20,13 @@ I'm always learning, building, breaking things, and figuring out better ways to 
 - **Security:** IAM, PAM, SAML, OAuth 2.0, SSO, Active Directory, Session Monitoring, TCP/IP, Firewalls
 
 
+### 🚀 What I'm Interested In
+
+- **AI & Agentic Systems:** LLM-powered applications, AI agents, RAG architectures, multi-agent systems, prompt engineering
+- **Software Engineering:** Product engineering, scalable backend systems, distributed systems, API design
+- **Emerging Technologies:** Generative AI, developer tools, intelligent automation, human-in-the-loop systems
+- **Building & Exploring:** Open-source contributions, hackathons, side projects, experimenting with new technologies
+
 ### 📫 Reach me 
 
 <p align="left">
