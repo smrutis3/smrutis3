@@ -1,12 +1,13 @@
 <h1 align="left">Hi, I'm Smruti Singh 👋</h1>
 
 
-I'm a customer-facing Software Engineer who works at the intersection of engineering and client success - deploying, implementing, and supporting systems directly within client environments. I care about getting things right the first time: reliable integrations, correct data, and solutions that hold up long after go-live, not just at demo time.
+I'm a Software Engineer who enjoys building at the intersection of product engineering, customer problems, and AI. I like working close to users, understanding what's actually broken or missing, and turning those problems into reliable software. From backend systems and API integrations to data pipelines and user-facing applications, I enjoy owning problems end-to-end and building things that work beyond the demo.
 
-I completed my Master's in Information Management from the **University of Illinois Urbana-Champaign**, and prior experience at **ARCON Tech Solutions** working on PAM/IAM (Privileged & Identity Access Management) implementation. I like building products end-to-end that is from data pipelines to the UI people actually touch.
+I hold a Master's in Information Management from the University of Illinois Urbana-Champaign and have worked across software engineering, enterprise integrations, and cloud infrastructure at IDX Exchange and ARCON Tech Solutions. My experience spans building backend workflows, working with APIs and databases, automating processes, and deploying solutions in real-world environments.
 
+I'm particularly interested in how AI is changing the way we build software. What started as experimenting with prompts evolved into building RAG pipelines, integrating LLMs into applications, and exploring agentic workflows. I enjoy understanding how these systems work under the hood, experimenting with new tools, and figuring out how to make AI applications more reliable, useful, and production-ready.
 
-My relationship with AI started the way most people's does - typing in a prompt and trusting whatever came back. Somewhere along the way that shifted. I got curious about *why* certain prompts worked and others didn't, learned to give models the right context instead of hoping they'd guess it, and started building RAG pipelines instead of just calling an API. I still get things wrong constantly, that's kind of the point. I'm not chasing a finished skillset here; I'm chasing whatever the next tool or technique turns out to be, one failed attempt at a time.
+I'm always learning, building, breaking things, and figuring out better ways to solve problems. That's what keeps engineering interesting.
 
 
 ### 🛠️ Tech I work with 
@@ -17,7 +18,9 @@ My relationship with AI started the way most people's does - typing in a prompt 
 - **Cloud & DevOps:** AWS, GCP, Lambda, API Gateway, S3, SQS, Docker, Kubernetes, Terraform, GitHub Actions, CI/CD
 - **AI & Developer Tooling:** OpenAI APIs, RAG, LLM Integrations, Agentic AI, Cursor, Claude Code, Git
 - **Security:** IAM, PAM, SAML, OAuth 2.0, SSO, Active Directory, Session Monitoring, TCP/IP, Firewalls
-### 📫 Reach me
+
+
+### 📫 Reach me 
 
 <p align="left">
   <a href="https://www.linkedin.com/in/smruti-singh/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
