@@ -11,11 +11,12 @@ My relationship with AI started the way most people's does - typing in a prompt 
 
 ### 🛠️ Tech I work with 
 
-- **Languages:** Python, TypeScript, JavaScript, SQL
-- **Backend:** Flask, Node.js, REST APIs, FastAPI
+- **Languages:** Python, TypeScript, JavaScript, Java, SQL, C/C++
+- **Backend:** React, Next.js, Node.js, Flask, FastAPI, REST APIs
 - **Data & Infra:** PostgreSQL, AWS Lambda, AWS API Gateway, MongoDB
-- **Cloud & AI Tooling:** AWS, GCP, OpenAI API, Cursor, Claude Code, Git
-- **Security:** IAM, PAM, SAML, OAuth, SSO, Session Monitoring, TCP/IP, Firewalls
+- **Cloud & DevOps:** AWS, GCP, Lambda, API Gateway, S3, SQS, Docker, Kubernetes, Terraform, GitHub Actions, CI/CD
+- **AI & Developer Tooling:** OpenAI APIs, RAG, LLM Integrations, Agentic AI, Cursor, Claude Code, Git
+- **Security:** IAM, PAM, SAML, OAuth 2.0, SSO, Active Directory, Session Monitoring, TCP/IP, Firewalls
 ### 📫 Reach me
 
 <p align="left">
